@@ -1,0 +1,10 @@
+{
+  "name": "TPQ Al-Furqon Rembang - Smart Madrasah",
+  "short_name": "Al-Furqon",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8f4",
+  "theme_color": "#14532d",
+  "description": "Manajemen TPQ Al-Furqon Rembang",
+  "icons": []
+}
